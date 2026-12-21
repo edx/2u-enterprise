@@ -14,7 +14,6 @@ serve to show the default.
 import os
 import sys
 from datetime import datetime
-from importlib.metadata import version as get_version
 from subprocess import check_call
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -22,6 +21,8 @@ sys.path.append(REPO_ROOT)
 
 import django
 from django.conf import settings
+
+import enterprise
 
 # Add any Sphinx extension module names here, as strings. They can be
 # extensions coming with Sphinx (named 'sphinx.ext.*') or your custom
@@ -97,7 +98,7 @@ napoleon_custom_sections = [
 # built documents.
 #
 # The short X.Y version.
-version = get_version('2u-enterprise')
+version = enterprise.__version__
 # The full version, including alpha/beta/rc tags.
 release = version
 

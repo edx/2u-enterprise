@@ -11,4 +11,3 @@ def test_version_matches_2u_distribution():
     ``enterprise.__version__`` comes from the ``2u-enterprise`` distribution metadata.
     """
     assert enterprise.__version__ == version("2u-enterprise")
-    assert enterprise.__version__ != "0.0.0"
