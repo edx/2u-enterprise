@@ -9,17 +9,17 @@ supported-markers = [
     "python_full_version >= '3.12'",
 ]
 conflicts = [[
-    { package = "edx-enterprise", group = "js-test" },
-    { package = "edx-enterprise", group = "test-master" },
+    { package = "2u-enterprise", group = "js-test" },
+    { package = "2u-enterprise", group = "test-master" },
 ], [
-    { package = "edx-enterprise", group = "js-test" },
-    { package = "edx-enterprise", group = "test" },
+    { package = "2u-enterprise", group = "js-test" },
+    { package = "2u-enterprise", group = "test" },
 ], [
-    { package = "edx-enterprise", group = "doc" },
-    { package = "edx-enterprise", group = "js-test" },
+    { package = "2u-enterprise", group = "doc" },
+    { package = "2u-enterprise", group = "js-test" },
 ], [
-    { package = "edx-enterprise", group = "dev" },
-    { package = "edx-enterprise", group = "js-test" },
+    { package = "2u-enterprise", group = "dev" },
+    { package = "2u-enterprise", group = "js-test" },
 ]]
 
 [manifest]
@@ -335,6 +335,288 @@ constraints = [
     { name = "xss-utils", specifier = "==1.1.0" },
     { name = "yarl", specifier = "==1.25.1" },
     { name = "zipp", specifier = "==4.1.2" },
+]
+
+[[package]]
+name = "2u-enterprise"
+source = { editable = "." }
+default-groups = []
+dependencies = [
+    { name = "bleach" },
+    { name = "celery" },
+    { name = "code-annotations" },
+    { name = "cryptography" },
+    { name = "django" },
+    { name = "django-cache-memoize" },
+    { name = "django-config-models" },
+    { name = "django-countries" },
+    { name = "django-crum" },
+    { name = "django-fernet-fields-v2" },
+    { name = "django-filter" },
+    { name = "django-ipware" },
+    { name = "django-model-utils" },
+    { name = "django-multi-email-field" },
+    { name = "django-oauth-toolkit" },
+    { name = "django-object-actions" },
+    { name = "django-simple-history" },
+    { name = "django-waffle" },
+    { name = "djangorestframework" },
+    { name = "djangorestframework-xml" },
+    { name = "edx-django-utils" },
+    { name = "edx-drf-extensions" },
+    { name = "edx-opaque-keys" },
+    { name = "edx-rbac" },
+    { name = "edx-rest-api-client" },
+    { name = "edx-toggles" },
+    { name = "jsondiff" },
+    { name = "jsonfield" },
+    { name = "lxml" },
+    { name = "markupsafe" },
+    { name = "openedx-atlas" },
+    { name = "openedx-events" },
+    { name = "openedx-filters" },
+    { name = "paramiko" },
+    { name = "path-py" },
+    { name = "pgpy" },
+    { name = "pillow" },
+    { name = "python-dateutil" },
+    { name = "python3-saml" },
+    { name = "pytz" },
+    { name = "requests" },
+    { name = "rules" },
+    { name = "slumber" },
+    { name = "social-auth-app-django" },
+    { name = "stevedore" },
+    { name = "testfixtures" },
+    { name = "tincan" },
+    { name = "unicodecsv" },
+]
+
+[package.optional-dependencies]
+braze = [
+    { name = "edx-braze-client" },
+]
+
+[package.dev-dependencies]
+ci = [
+    { name = "tox" },
+    { name = "tox-uv" },
+]
+dev = [
+    { name = "build" },
+    { name = "ddt" },
+    { name = "diff-cover" },
+    { name = "django-mock-queries" },
+    { name = "django-model-utils" },
+    { name = "doc8" },
+    { name = "docutils" },
+    { name = "edx-api-doc-tools" },
+    { name = "edx-braze-client" },
+    { name = "edx-i18n-tools" },
+    { name = "edx-lint" },
+    { name = "factory-boy" },
+    { name = "freezegun" },
+    { name = "isort" },
+    { name = "mock" },
+    { name = "myst-parser" },
+    { name = "pycodestyle" },
+    { name = "pydocstyle" },
+    { name = "pytest" },
+    { name = "pytest-cov" },
+    { name = "pytest-django" },
+    { name = "readme-renderer" },
+    { name = "responses" },
+    { name = "sphinx" },
+    { name = "sphinx-book-theme" },
+    { name = "sphinxcontrib-mermaid" },
+    { name = "testfixtures" },
+    { name = "tox" },
+    { name = "tox-uv" },
+    { name = "twine" },
+    { name = "wheel" },
+]
+doc = [
+    { name = "build" },
+    { name = "doc8" },
+    { name = "docutils" },
+    { name = "edx-api-doc-tools" },
+    { name = "edx-braze-client" },
+    { name = "factory-boy" },
+    { name = "myst-parser" },
+    { name = "pytest" },
+    { name = "readme-renderer" },
+    { name = "sphinx" },
+    { name = "sphinx-book-theme" },
+    { name = "sphinxcontrib-mermaid" },
+    { name = "twine" },
+]
+js-test = [
+    { name = "jaraco-classes" },
+    { name = "jaraco-collections" },
+    { name = "jaraco-functools" },
+    { name = "jasmine" },
+    { name = "tempora" },
+]
+mysql = [
+    { name = "mysqlclient" },
+]
+postgresql = [
+    { name = "psycopg2-binary" },
+]
+test = [
+    { name = "ddt" },
+    { name = "diff-cover" },
+    { name = "django-mock-queries" },
+    { name = "django-model-utils" },
+    { name = "edx-api-doc-tools" },
+    { name = "edx-braze-client" },
+    { name = "factory-boy" },
+    { name = "freezegun" },
+    { name = "mock" },
+    { name = "pytest-cov" },
+    { name = "pytest-django" },
+    { name = "responses" },
+    { name = "testfixtures" },
+]
+test-master = [
+    { name = "edx-api-doc-tools" },
+    { name = "edx-braze-client" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "bleach" },
+    { name = "celery" },
+    { name = "code-annotations" },
+    { name = "cryptography" },
+    { name = "django" },
+    { name = "django-cache-memoize" },
+    { name = "django-config-models" },
+    { name = "django-countries" },
+    { name = "django-crum" },
+    { name = "django-fernet-fields-v2" },
+    { name = "django-filter" },
+    { name = "django-ipware" },
+    { name = "django-model-utils" },
+    { name = "django-multi-email-field" },
+    { name = "django-oauth-toolkit" },
+    { name = "django-object-actions" },
+    { name = "django-simple-history" },
+    { name = "django-waffle" },
+    { name = "djangorestframework" },
+    { name = "djangorestframework-xml" },
+    { name = "edx-braze-client", marker = "extra == 'braze'" },
+    { name = "edx-django-utils", specifier = ">=3.12.0" },
+    { name = "edx-drf-extensions" },
+    { name = "edx-opaque-keys", extras = ["django"] },
+    { name = "edx-rbac" },
+    { name = "edx-rest-api-client" },
+    { name = "edx-toggles" },
+    { name = "jsondiff" },
+    { name = "jsonfield" },
+    { name = "lxml" },
+    { name = "markupsafe" },
+    { name = "openedx-atlas" },
+    { name = "openedx-events" },
+    { name = "openedx-filters" },
+    { name = "paramiko" },
+    { name = "path-py" },
+    { name = "pgpy" },
+    { name = "pillow" },
+    { name = "python-dateutil" },
+    { name = "python3-saml" },
+    { name = "pytz" },
+    { name = "requests" },
+    { name = "rules" },
+    { name = "slumber" },
+    { name = "social-auth-app-django" },
+    { name = "stevedore" },
+    { name = "testfixtures" },
+    { name = "tincan" },
+    { name = "unicodecsv" },
+]
+provides-extras = ["braze"]
+
+[package.metadata.requires-dev]
+ci = [
+    { name = "tox" },
+    { name = "tox-uv" },
+]
+dev = [
+    { name = "build" },
+    { name = "ddt", specifier = "<1.4.0" },
+    { name = "diff-cover" },
+    { name = "django-mock-queries" },
+    { name = "django-model-utils" },
+    { name = "doc8" },
+    { name = "docutils" },
+    { name = "edx-api-doc-tools" },
+    { name = "edx-braze-client" },
+    { name = "edx-i18n-tools" },
+    { name = "edx-lint" },
+    { name = "factory-boy" },
+    { name = "freezegun" },
+    { name = "isort" },
+    { name = "mock" },
+    { name = "myst-parser" },
+    { name = "pycodestyle" },
+    { name = "pydocstyle" },
+    { name = "pytest" },
+    { name = "pytest-cov" },
+    { name = "pytest-django" },
+    { name = "readme-renderer" },
+    { name = "responses" },
+    { name = "sphinx" },
+    { name = "sphinx-book-theme" },
+    { name = "sphinxcontrib-mermaid" },
+    { name = "testfixtures" },
+    { name = "tox" },
+    { name = "tox-uv" },
+    { name = "twine" },
+    { name = "wheel" },
+]
+doc = [
+    { name = "build" },
+    { name = "doc8" },
+    { name = "docutils" },
+    { name = "edx-api-doc-tools" },
+    { name = "edx-braze-client" },
+    { name = "factory-boy" },
+    { name = "myst-parser" },
+    { name = "pytest" },
+    { name = "readme-renderer" },
+    { name = "sphinx" },
+    { name = "sphinx-book-theme" },
+    { name = "sphinxcontrib-mermaid" },
+    { name = "twine" },
+]
+js-test = [
+    { name = "jaraco-classes" },
+    { name = "jaraco-collections" },
+    { name = "jaraco-functools" },
+    { name = "jasmine" },
+    { name = "tempora" },
+]
+mysql = [{ name = "mysqlclient" }]
+postgresql = [{ name = "psycopg2-binary" }]
+test = [
+    { name = "ddt", specifier = "<1.4.0" },
+    { name = "diff-cover" },
+    { name = "django-mock-queries" },
+    { name = "django-model-utils" },
+    { name = "edx-api-doc-tools" },
+    { name = "edx-braze-client" },
+    { name = "factory-boy" },
+    { name = "freezegun" },
+    { name = "mock" },
+    { name = "pytest-cov" },
+    { name = "pytest-django" },
+    { name = "responses" },
+    { name = "testfixtures" },
+]
+test-master = [
+    { name = "edx-api-doc-tools" },
+    { name = "edx-braze-client" },
 ]
 
 [[package]]
@@ -992,8 +1274,8 @@ version = "3.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
-    { name = "jinja2", version = "2.11.3", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-14-edx-enterprise-js-test'" },
-    { name = "jinja2", version = "3.1.6", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-14-edx-enterprise-dev' or extra == 'group-14-edx-enterprise-doc' or extra != 'group-14-edx-enterprise-js-test' or extra == 'group-14-edx-enterprise-test' or extra == 'group-14-edx-enterprise-test-master'" },
+    { name = "jinja2", version = "2.11.3", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-13-2u-enterprise-js-test'" },
+    { name = "jinja2", version = "3.1.6", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-13-2u-enterprise-dev' or extra == 'group-13-2u-enterprise-doc' or extra != 'group-13-2u-enterprise-js-test' or extra == 'group-13-2u-enterprise-test' or extra == 'group-13-2u-enterprise-test-master'" },
     { name = "python-slugify" },
     { name = "pyyaml" },
     { name = "stevedore" },
@@ -1648,290 +1930,12 @@ wheels = [
 ]
 
 [[package]]
-name = "edx-enterprise"
-source = { editable = "." }
-default-groups = []
-dependencies = [
-    { name = "bleach" },
-    { name = "celery" },
-    { name = "code-annotations" },
-    { name = "cryptography" },
-    { name = "django" },
-    { name = "django-cache-memoize" },
-    { name = "django-config-models" },
-    { name = "django-countries" },
-    { name = "django-crum" },
-    { name = "django-fernet-fields-v2" },
-    { name = "django-filter" },
-    { name = "django-ipware" },
-    { name = "django-model-utils" },
-    { name = "django-multi-email-field" },
-    { name = "django-oauth-toolkit" },
-    { name = "django-object-actions" },
-    { name = "django-simple-history" },
-    { name = "django-waffle" },
-    { name = "djangorestframework" },
-    { name = "djangorestframework-xml" },
-    { name = "edx-django-utils" },
-    { name = "edx-drf-extensions" },
-    { name = "edx-opaque-keys" },
-    { name = "edx-rbac" },
-    { name = "edx-rest-api-client" },
-    { name = "edx-toggles" },
-    { name = "jsondiff" },
-    { name = "jsonfield" },
-    { name = "lxml" },
-    { name = "markupsafe" },
-    { name = "openedx-atlas" },
-    { name = "openedx-events" },
-    { name = "openedx-filters" },
-    { name = "paramiko" },
-    { name = "path-py" },
-    { name = "pgpy" },
-    { name = "pillow" },
-    { name = "python-dateutil" },
-    { name = "python3-saml" },
-    { name = "pytz" },
-    { name = "requests" },
-    { name = "rules" },
-    { name = "slumber" },
-    { name = "social-auth-app-django" },
-    { name = "stevedore" },
-    { name = "testfixtures" },
-    { name = "tincan" },
-    { name = "unicodecsv" },
-]
-
-[package.optional-dependencies]
-braze = [
-    { name = "edx-braze-client" },
-]
-
-[package.dev-dependencies]
-ci = [
-    { name = "tox" },
-    { name = "tox-uv" },
-]
-dev = [
-    { name = "build" },
-    { name = "ddt" },
-    { name = "diff-cover" },
-    { name = "django-mock-queries" },
-    { name = "django-model-utils" },
-    { name = "doc8" },
-    { name = "docutils" },
-    { name = "edx-api-doc-tools" },
-    { name = "edx-braze-client" },
-    { name = "edx-i18n-tools" },
-    { name = "edx-lint" },
-    { name = "factory-boy" },
-    { name = "freezegun" },
-    { name = "isort" },
-    { name = "mock" },
-    { name = "myst-parser" },
-    { name = "pycodestyle" },
-    { name = "pydocstyle" },
-    { name = "pytest" },
-    { name = "pytest-cov" },
-    { name = "pytest-django" },
-    { name = "readme-renderer" },
-    { name = "responses" },
-    { name = "sphinx" },
-    { name = "sphinx-book-theme" },
-    { name = "sphinxcontrib-mermaid" },
-    { name = "testfixtures" },
-    { name = "tox" },
-    { name = "tox-uv" },
-    { name = "twine" },
-    { name = "wheel" },
-]
-doc = [
-    { name = "build" },
-    { name = "doc8" },
-    { name = "docutils" },
-    { name = "edx-api-doc-tools" },
-    { name = "edx-braze-client" },
-    { name = "factory-boy" },
-    { name = "myst-parser" },
-    { name = "pytest" },
-    { name = "readme-renderer" },
-    { name = "sphinx" },
-    { name = "sphinx-book-theme" },
-    { name = "sphinxcontrib-mermaid" },
-    { name = "twine" },
-]
-js-test = [
-    { name = "jaraco-classes" },
-    { name = "jaraco-collections" },
-    { name = "jaraco-functools" },
-    { name = "jasmine" },
-    { name = "tempora" },
-]
-postgresql = [
-    { name = "psycopg2-binary" },
-]
-test = [
-    { name = "ddt" },
-    { name = "diff-cover" },
-    { name = "django-mock-queries" },
-    { name = "django-model-utils" },
-    { name = "edx-api-doc-tools" },
-    { name = "edx-braze-client" },
-    { name = "factory-boy" },
-    { name = "freezegun" },
-    { name = "mock" },
-    { name = "pytest-cov" },
-    { name = "pytest-django" },
-    { name = "responses" },
-    { name = "testfixtures" },
-]
-test-master = [
-    { name = "edx-api-doc-tools" },
-    { name = "edx-braze-client" },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "bleach" },
-    { name = "celery" },
-    { name = "code-annotations" },
-    { name = "cryptography" },
-    { name = "django" },
-    { name = "django-cache-memoize" },
-    { name = "django-config-models" },
-    { name = "django-countries" },
-    { name = "django-crum" },
-    { name = "django-fernet-fields-v2" },
-    { name = "django-filter" },
-    { name = "django-ipware" },
-    { name = "django-model-utils" },
-    { name = "django-multi-email-field" },
-    { name = "django-oauth-toolkit" },
-    { name = "django-object-actions" },
-    { name = "django-simple-history" },
-    { name = "django-waffle" },
-    { name = "djangorestframework" },
-    { name = "djangorestframework-xml" },
-    { name = "edx-braze-client", marker = "extra == 'braze'" },
-    { name = "edx-django-utils", specifier = ">=3.12.0" },
-    { name = "edx-drf-extensions" },
-    { name = "edx-opaque-keys", extras = ["django"] },
-    { name = "edx-rbac" },
-    { name = "edx-rest-api-client" },
-    { name = "edx-toggles" },
-    { name = "jsondiff" },
-    { name = "jsonfield" },
-    { name = "lxml" },
-    { name = "markupsafe" },
-    { name = "openedx-atlas" },
-    { name = "openedx-events" },
-    { name = "openedx-filters" },
-    { name = "paramiko" },
-    { name = "path-py" },
-    { name = "pgpy" },
-    { name = "pillow" },
-    { name = "python-dateutil" },
-    { name = "python3-saml" },
-    { name = "pytz" },
-    { name = "requests" },
-    { name = "rules" },
-    { name = "slumber" },
-    { name = "social-auth-app-django" },
-    { name = "stevedore" },
-    { name = "testfixtures" },
-    { name = "tincan" },
-    { name = "unicodecsv" },
-]
-provides-extras = ["braze"]
-
-[package.metadata.requires-dev]
-ci = [
-    { name = "tox" },
-    { name = "tox-uv" },
-]
-dev = [
-    { name = "build" },
-    { name = "ddt", specifier = "<1.4.0" },
-    { name = "diff-cover" },
-    { name = "django-mock-queries" },
-    { name = "django-model-utils" },
-    { name = "doc8" },
-    { name = "docutils" },
-    { name = "edx-api-doc-tools" },
-    { name = "edx-braze-client" },
-    { name = "edx-i18n-tools" },
-    { name = "edx-lint" },
-    { name = "factory-boy" },
-    { name = "freezegun" },
-    { name = "isort" },
-    { name = "mock" },
-    { name = "myst-parser" },
-    { name = "pycodestyle" },
-    { name = "pydocstyle" },
-    { name = "pytest" },
-    { name = "pytest-cov" },
-    { name = "pytest-django" },
-    { name = "readme-renderer" },
-    { name = "responses" },
-    { name = "sphinx" },
-    { name = "sphinx-book-theme" },
-    { name = "sphinxcontrib-mermaid" },
-    { name = "testfixtures" },
-    { name = "tox" },
-    { name = "tox-uv" },
-    { name = "twine" },
-    { name = "wheel" },
-]
-doc = [
-    { name = "build" },
-    { name = "doc8" },
-    { name = "docutils" },
-    { name = "edx-api-doc-tools" },
-    { name = "edx-braze-client" },
-    { name = "factory-boy" },
-    { name = "myst-parser" },
-    { name = "pytest" },
-    { name = "readme-renderer" },
-    { name = "sphinx" },
-    { name = "sphinx-book-theme" },
-    { name = "sphinxcontrib-mermaid" },
-    { name = "twine" },
-]
-js-test = [
-    { name = "jaraco-classes" },
-    { name = "jaraco-collections" },
-    { name = "jaraco-functools" },
-    { name = "jasmine" },
-    { name = "tempora" },
-]
-postgresql = [{ name = "psycopg2-binary" }]
-test = [
-    { name = "ddt", specifier = "<1.4.0" },
-    { name = "diff-cover" },
-    { name = "django-mock-queries" },
-    { name = "django-model-utils" },
-    { name = "edx-api-doc-tools" },
-    { name = "edx-braze-client" },
-    { name = "factory-boy" },
-    { name = "freezegun" },
-    { name = "mock" },
-    { name = "pytest-cov" },
-    { name = "pytest-django" },
-    { name = "responses" },
-    { name = "testfixtures" },
-]
-test-master = [
-    { name = "edx-api-doc-tools" },
-    { name = "edx-braze-client" },
-]
-
-[[package]]
 name = "edx-i18n-tools"
 version = "2.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "django" },
-    { name = "lxml", extra = ["html-clean"], marker = "extra == 'group-14-edx-enterprise-dev' or extra == 'group-14-edx-enterprise-doc' or extra != 'group-14-edx-enterprise-js-test' or extra == 'group-14-edx-enterprise-test' or extra == 'group-14-edx-enterprise-test-master'" },
+    { name = "lxml", extra = ["html-clean"], marker = "extra == 'group-13-2u-enterprise-dev' or extra == 'group-13-2u-enterprise-doc' or extra != 'group-13-2u-enterprise-js-test' or extra == 'group-13-2u-enterprise-test' or extra == 'group-13-2u-enterprise-test-master'" },
     { name = "path" },
     { name = "polib" },
     { name = "pyyaml" },
@@ -2609,7 +2613,7 @@ resolution-markers = [
     "python_full_version >= '3.12' and python_full_version < '3.14'",
 ]
 dependencies = [
-    { name = "markupsafe", marker = "extra == 'group-14-edx-enterprise-js-test'" },
+    { name = "markupsafe", marker = "extra == 'group-13-2u-enterprise-js-test'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/4f/e7/65300e6b32e69768ded990494809106f87da1d436418d5f1367ed3966fd7/Jinja2-2.11.3.tar.gz", hash = "sha256:a6d58433de0ae800347cab1fa3043cebbabe8baa9d29e668f1c768cb87a333c6", size = 257589, upload-time = "2021-01-31T16:33:09.175Z" }
 wheels = [
@@ -2625,7 +2629,7 @@ resolution-markers = [
     "python_full_version >= '3.12' and python_full_version < '3.14'",
 ]
 dependencies = [
-    { name = "markupsafe", marker = "extra == 'group-14-edx-enterprise-dev' or extra == 'group-14-edx-enterprise-doc' or extra != 'group-14-edx-enterprise-js-test' or extra == 'group-14-edx-enterprise-test' or extra == 'group-14-edx-enterprise-test-master'" },
+    { name = "markupsafe", marker = "extra == 'group-13-2u-enterprise-dev' or extra == 'group-13-2u-enterprise-doc' or extra != 'group-13-2u-enterprise-js-test' or extra == 'group-13-2u-enterprise-test' or extra == 'group-13-2u-enterprise-test-master'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/df/bf/f7da0350254c0ed7c72f3e33cef02e048281fec7ecec5f032d4aac52226b/jinja2-3.1.6.tar.gz", hash = "sha256:0137fb05990d35f1275a587e9aee6d56da821fc83491a0fb838183be43f66d6d", size = 245115, upload-time = "2025-03-05T20:05:02.478Z" }
 wheels = [
@@ -3090,6 +3094,28 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/a2/bd/0e2033a7435f8d2311be37363fedc88bdfa9fd95c364ee8ac3216eb63e36/msgpack-1.2.4-cp315-cp315t-win32.whl", hash = "sha256:34051de19ae532ba47fcab5b0abd08c25c7a64ff763ad819f18764d45f3c2c81", size = 76256, upload-time = "2026-10-26T17:55:44.588Z" },
     { url = "https://files.pythonhosted.org/packages/b3/3f/aa7265f25dafb6af7567a1a7d0a95c5566803db2226c5e084dc5850cfd96/msgpack-1.2.4-cp315-cp315t-win_amd64.whl", hash = "sha256:6ad2f0808099d4281208ff2c756efa958a55a7c8eb21fe1c7052b95c584f02f1", size = 83939, upload-time = "2026-10-26T17:55:45.773Z" },
     { url = "https://files.pythonhosted.org/packages/bf/f2/c53904c4bc3da828fb75678bf489ece808a277affa73f8a7a91dfb7c5851/msgpack-1.2.4-cp315-cp315t-win_arm64.whl", hash = "sha256:e38d854f1c60e94f46d998765201126338bde3fe1b029be0d849094bcbef72c2", size = 77995, upload-time = "2026-10-26T17:55:47.016Z" },
+]
+
+[[package]]
+name = "mysqlclient"
+version = "2.3.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/ef/8f/b9488795d21a76c1520905feba5afb6233f16510797a28b51f2b2688c93e/mysqlclient-2.3.0.tar.gz", hash = "sha256:bea8294964266f6486f1ca514ccfcdbc54d4fe0d32882b38c1d4594df870be8b", size = 102185, upload-time = "2026-09-14T15:38:30.784Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/bd/9a/49c257f71e187f37ec24cc4a7c071b1788a819054ee3b3133332c074b2cb/mysqlclient-2.3.0-cp311-cp311-win_amd64.whl", hash = "sha256:6a691aab1a6d22fb04aa08977ced9ecf0c1c781d0d985f7814972c3626db9390", size = 217316, upload-time = "2026-09-14T15:38:15.847Z" },
+    { url = "https://files.pythonhosted.org/packages/87/91/cdf42e08f3188ec4efb5e89883afb78cda3db50cd68616bce5814a27b769/mysqlclient-2.3.0-cp311-cp311-win_arm64.whl", hash = "sha256:8b3a5ebc0a2983bc252116dd132ab4c746085fa727b5c98c09edcda09dc09d0f", size = 208447, upload-time = "2026-09-14T15:38:16.867Z" },
+    { url = "https://files.pythonhosted.org/packages/61/48/5474ffb47d1f27600737ae6b4860fc4bbc17b7e7f1dec9b8b765a75d66e5/mysqlclient-2.3.0-cp312-cp312-win_amd64.whl", hash = "sha256:effb81eb6d1f1df6c1d95f63f117bec5007e9c64487e9fa17d5696f2a5338358", size = 217531, upload-time = "2026-09-14T15:38:17.871Z" },
+    { url = "https://files.pythonhosted.org/packages/a3/37/9205f687a60196e77d9bc4dd94fdb3c88a24b5cb920fdaf1acf363791bdd/mysqlclient-2.3.0-cp312-cp312-win_arm64.whl", hash = "sha256:7c3c4b3edcc7dc50d23fb5634e0e82bce8ab7de5b83d03fddc1c9979c18607a4", size = 208548, upload-time = "2026-09-14T15:38:18.884Z" },
+    { url = "https://files.pythonhosted.org/packages/1d/12/cf11b4df3ee7ca9957487a5e4c99f33611119b086b1d94e14a2ceb21797e/mysqlclient-2.3.0-cp313-cp313-win_amd64.whl", hash = "sha256:60365cce6765b94eeb621aa0f9505044ec9b4ea191cd68500f0a35b2d6d2758b", size = 217521, upload-time = "2026-09-14T15:38:19.87Z" },
+    { url = "https://files.pythonhosted.org/packages/6c/ed/4ef9c56dd78a5b6f4ede1574629e532e3f2b97bdd764a6d172fb7ed20fc4/mysqlclient-2.3.0-cp313-cp313-win_arm64.whl", hash = "sha256:a6beb9ca67a9224ff4b45f7f9118f0932038fa38d59ca2e38ae35b5225984d7d", size = 208546, upload-time = "2026-09-14T15:38:21.073Z" },
+    { url = "https://files.pythonhosted.org/packages/6e/5f/f62d1263a942e97ca34ea8bf151c13a638fea7a5a544aa9db3d6dad7671d/mysqlclient-2.3.0-cp314-cp314-win_amd64.whl", hash = "sha256:5d4c53eb9c5625dd68b6fed32c8cf00ba19cd1c3073645dec309a9d16bd029e2", size = 222543, upload-time = "2026-09-14T15:38:22.036Z" },
+    { url = "https://files.pythonhosted.org/packages/9d/e5/1de3e1fc27009a6da30a52167e98f52ab4277d089eaff7152f6156745af9/mysqlclient-2.3.0-cp314-cp314-win_arm64.whl", hash = "sha256:cfe14103280d5a4968fe8a3ace2a8939ef68a1d881aec9872d06746106b49f7f", size = 213120, upload-time = "2026-09-14T15:38:23.063Z" },
+    { url = "https://files.pythonhosted.org/packages/b3/ea/d7ebc53af9d3341e5c049795ec5e88946d83cbd26ee468475ae0c3b21d7f/mysqlclient-2.3.0-cp314-cp314t-win_amd64.whl", hash = "sha256:673891700dafbc66a6a8df12059b53a65905ec6e8dec615392fb984299880c0d", size = 222969, upload-time = "2026-09-14T15:38:24.168Z" },
+    { url = "https://files.pythonhosted.org/packages/4b/42/9ff798c066e33df9f7b58822a3eaf26185c3cb7e61a8186a56243b006066/mysqlclient-2.3.0-cp314-cp314t-win_arm64.whl", hash = "sha256:fe27c63ba9088b28467bf276f93f0b4a9062beabaeeb9692593e774d1146cce2", size = 213680, upload-time = "2026-09-14T15:38:25.259Z" },
+    { url = "https://files.pythonhosted.org/packages/d2/0f/29185111b7c0dd264e910c1250f2fd9a452ebad7fb272e750d8ffb18e67c/mysqlclient-2.3.0-cp315-cp315-win_amd64.whl", hash = "sha256:3c601984c286c51080e0d3e9a857bc014713e6338b5f9c0a5df453a341b14022", size = 222537, upload-time = "2026-09-14T15:38:26.308Z" },
+    { url = "https://files.pythonhosted.org/packages/32/7b/4a050453adb5d07ee5f979f17409f93be545baae786dd58698f82b08a3e1/mysqlclient-2.3.0-cp315-cp315-win_arm64.whl", hash = "sha256:3d39527a5525b4ebff99721d063f4fe9e459b9e437c7b7698374966d92d4355d", size = 213112, upload-time = "2026-09-14T15:38:27.329Z" },
+    { url = "https://files.pythonhosted.org/packages/a2/13/a046e9df6d69778b7de66f3d2ad83e563045992959efafb7b2ef62af0560/mysqlclient-2.3.0-cp315-cp315t-win_amd64.whl", hash = "sha256:24164ba592065ae5ff0149bb5707d05772335935059474fb75d864e5d0f94d63", size = 222969, upload-time = "2026-09-14T15:38:28.468Z" },
+    { url = "https://files.pythonhosted.org/packages/f8/13/cf40c2957bebe95fa109feb8a28fe0871ba4bd5e37c77b6128114ec20712/mysqlclient-2.3.0-cp315-cp315t-win_arm64.whl", hash = "sha256:f1ec49f73dad7df8f2da4d9de0f875f03c8bd44fbe77878522204c0646822f63", size = 213723, upload-time = "2026-09-14T15:38:29.69Z" },
 ]
 
 [[package]]
@@ -3851,7 +3877,7 @@ name = "pytest-cov"
 version = "7.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "coverage", marker = "extra == 'group-14-edx-enterprise-dev' or extra == 'group-14-edx-enterprise-doc' or extra != 'group-14-edx-enterprise-js-test' or extra == 'group-14-edx-enterprise-test' or extra == 'group-14-edx-enterprise-test-master'" },
+    { name = "coverage", marker = "extra == 'group-13-2u-enterprise-dev' or extra == 'group-13-2u-enterprise-doc' or extra != 'group-13-2u-enterprise-js-test' or extra == 'group-13-2u-enterprise-test' or extra == 'group-13-2u-enterprise-test-master'" },
     { name = "pluggy" },
     { name = "pytest" },
 ]
@@ -4329,7 +4355,7 @@ dependencies = [
     { name = "trio" },
     { name = "trio-websocket" },
     { name = "typing-extensions" },
-    { name = "urllib3", extra = ["socks"], marker = "extra == 'group-14-edx-enterprise-js-test'" },
+    { name = "urllib3", extra = ["socks"], marker = "extra == 'group-13-2u-enterprise-js-test'" },
     { name = "websocket-client" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/96/07/d9a9ca4bbcfaad6e07e8034ccd719ef42032ab25a421fb9171baad4ed734/selenium-4.52.0.tar.gz", hash = "sha256:40f423c598cc85390c403ef626c9d3457c1ae834d4cf1f38637ebba3cb6f0d7a", size = 1062139, upload-time = "2026-10-29T13:09:43.51Z" }
