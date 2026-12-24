@@ -150,6 +150,12 @@ js_test = [
 postgresql = [
     "psycopg2-binary",
 ]
+# Only needed by the mysql8-migrations.yml CI job, which runs the migrations
+# against a real MySQL server. Not part of `dev` since nothing else in this repo
+# needs it (it builds from source and needs libmysqlclient-dev).
+mysql = [
+    "mysqlclient",
+]
 dev = [
     {include-group = "test-master"},
     {include-group = "doc"},

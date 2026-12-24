@@ -32,7 +32,7 @@ jobs:
     - name: Install system Packages
       run: |
         sudo apt-get update
-        sudo apt-get install -y libxmlsec1-dev
+        sudo apt-get install -y libxmlsec1-dev libmysqlclient-dev pkg-config
     - name: Install uv
       uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       with:
@@ -44,7 +44,7 @@ jobs:
         mysql -V
     - name: Install Python dependencies
       run: |
-        uv sync --locked --group dev --no-binary-package mysqlclient --no-binary-package xmlsec
+        uv sync --locked --group dev --group mysql --no-binary-package mysqlclient
     - name: Initiate Services
       run: |
         sudo systemctl start mysql.service
